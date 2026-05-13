@@ -1,0 +1,42 @@
+# Build artifacts
+build/
+devel/
+install/
+
+# ROS catkin workspace
+*.catkin
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Large model files
+*.pkl
+*.pth
+*.onnx
+*.engine
+*.yml
+*.yaml
+
+# Virtual environment
+.venv/
+venv/
+env/
